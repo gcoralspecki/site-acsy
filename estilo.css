@@ -103,6 +103,21 @@ mark{background:linear-gradient(transparent 58%,var(--areia-forte) 58%,var(--are
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3.5 13.5c2 1.2 3.6 3 5 5.2C11 12.6 15 7.6 20.8 3.6' fill='none' stroke='%2300875C' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
 .checklist b{font-weight:700;color:var(--marinho)}
 @media (min-width:900px){.situacoes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.situacoes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.situacao{scroll-margin-top:170px}
+.situacao .rotulo{font:500 .85rem/1.2 var(--f-titulo);letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-2)}
+.situacao .quem{font-size:1.3rem}
+.situacao .botao{justify-self:start;margin-top:8px}
+.situacao.arquiteto{margin-top:clamp(48px,6vw,72px);padding:clamp(24px,3vw,36px);background:var(--papel-2);border:2px solid var(--marinho);border-top-width:6px}
+@media (min-width:900px){.situacao.arquiteto .checklist{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}}
+
+/* Início: cidades e as 6 portas de entrada (as mesmas do cartão de visita) */
+.cidades{font-size:1.05rem;color:var(--tinta-2)}
+.cidades b{color:var(--marinho)}
+.portas{display:flex;flex-wrap:wrap;gap:8px;max-width:560px}
+.portas a{font:500 .95rem/1.2 var(--f-titulo);color:var(--marinho);text-decoration:none;padding:.55em .9em;border:1.5px solid var(--marinho);
+  border-radius:999px;background:var(--papel-2);transition:background-color .2s}
+.portas a:hover{background:var(--areia)}
 
 .nota-grande{position:relative;margin:clamp(48px,6vw,80px) auto 0;max-width:820px;background:var(--areia);padding:clamp(28px,4vw,44px);
   display:grid;gap:16px;justify-items:start;box-shadow:var(--sombra-foto);transform:rotate(-.6deg)}
