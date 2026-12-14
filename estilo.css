@@ -295,5 +295,8 @@ mark{background:linear-gradient(transparent 58%,var(--areia-forte) 58%,var(--are
 .outros-servicos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .outros-servicos a{display:inline-block;padding:.6em 1em;border:2px solid var(--marinho);border-radius:9px;background:var(--papel-2);text-decoration:none;font:500 1rem/1.2 var(--f-titulo)}
 .outros-servicos a:hover{background:var(--areia)}
+.cidades-lista{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.cidades-lista a{display:inline-block;padding:.6em 1em;border:2px solid var(--marinho);border-radius:9px;background:var(--papel-2);text-decoration:none;font:500 1rem/1.2 var(--f-titulo)}
+.cidades-lista a:hover{background:var(--areia)}
 .situacao .saiba{font:500 1rem/1.2 var(--f-titulo);justify-self:start}
 .servico-fotos{padding-top:14px}
